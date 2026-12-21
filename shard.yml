@@ -1,0 +1,10 @@
+name: ara3620
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Coast & Harbors Route Planner — plans a route over coastal legs from your own distance and pace: moving time, stops and overall pace (no external map or navigation) (ARA 3620, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara3620:
+    main: src/main.cr
